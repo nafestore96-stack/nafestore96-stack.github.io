@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nafestore.twa",
+      "sha256_cert_fingerprints": ["D1:37:A8:E9:4E:56:A6:6B:0D:98:22:E4:07:4D:DF:77:97:82:1A:B8:42:0A:9E:88:54:B9:FA:26:E4:73:47:8A"]
+    }
+  }
+]
